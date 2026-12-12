@@ -1,13 +1,9 @@
-# exp_2_mode_characteristics_of_reflex_klystron_oscillator
-
 # Experiment 2 — Mode Characteristics of Reflex Klystron
 ---
 ## Aim
-
 To study the mode characteristics of a reflex klystron and hence determine the mode number, transit time, electronic tuning range (ETR) and electronic tuning sensitivity (ETS).
 
 ## Equipment and Components
-
 1. Klystron power supply MTI KP 503
 2. Klystron tube / 2K25
 3. Isolator MTI/NVIS-204
@@ -19,7 +15,6 @@ To study the mode characteristics of a reflex klystron and hence determine the m
 9. Cathode ray oscilloscope Scientech-801C
 
 ## Experimental Setup
-
 <img width="870" height="295" alt="image" src="https://github.com/user-attachments/assets/9a3dedfa-312f-4f45-ab30-f3a8f4bd1639" />
 
 <img width="701" height="292" alt="image" src="https://github.com/user-attachments/assets/7d3952ea-2bb0-43d7-b35c-2a6ffff002c7" />
@@ -69,11 +64,11 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1280" height="991" alt="WhatsApp Image 2026-12-12 at 08 50 08" src="https://github.com/user-attachments/assets/b0134b36-f1f1-430a-aa18-326cc3045e2e" />
 
 ## Graph
 
-*(Include your own graph relevant to the experiment.)*
+<img width="792" height="690" alt="image" src="https://github.com/user-attachments/assets/034271e0-922e-4dfa-90f7-23a36997e890" />
 
 ## Precautions
 
@@ -90,4 +85,7 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Conclusion
 
-*(Write your own.)*
+Thus, the mode characteristics of the Reflex Klystron were studied successfully. The output power and frequency variations for different modes were observed, and the relationship between repeller voltage and oscillation frequency was verified. Hence, the characteristics of the Reflex Klystron were understood.
+
+
+
